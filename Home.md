@@ -18,9 +18,9 @@ Markdown: [Tutorial](https://www.markdowntutorial.com/)
 Softwareudviklingsmodeller:
 
 * Øvelse 1
-  * Agile.
-  * Agile.
   * Vandfaldsmodellen.
+  * Agile.
+  * Agile.
 * Øvelse 2
   * Lean Agile er en model som fokuser på at have løbende forbedringer i produktet.
   * Crystal Agile er en model som fokuser på mere folk end processen.
