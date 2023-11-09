@@ -1,22 +1,30 @@
 # Studieteknik
 
-[Se målpind]
+[Se målpind](https://github.com/DanjalSkaalum/Wiki.tec/wiki/M%C3%A5lpind)
 
-Markdown: [Tutorial][]
+Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
-- Italics and Bold
-- Headers
-- Links
-- Images
-- Blockquotes
-- Lists
-- Paragraphs
-- 
-My broad
+- [Italics and Bold](https://github.com/DanjalSkaalum/Wiki.tec/wiki/Italics-and-Bold)
+- [Headers](https://github.com/DanjalSkaalum/Wiki.tec/wiki/Headers)
+- [Links](https://github.com/DanjalSkaalum/Wiki.tec/wiki/Links)
+- [Images](https://github.com/DanjalSkaalum/Wiki.tec/wiki/Images)
+- [Blockquotes](https://github.com/DanjalSkaalum/Wiki.tec/wiki/Blockquotes)
+- [Lists](https://github.com/DanjalSkaalum/Wiki.tec/wiki/Lists)
+- [Paragraphs](https://github.com/DanjalSkaalum/Wiki.tec/wiki/Paragraphs)
+
+[My broad](https://github.com/users/DanjalSkaalum/projects/1/views/1)
 
 
 Softwareudviklingsmodeller:
 
-- Øvelse 1
-- Øvelse 2
+* Øvelse 1
+  * 1
+  * 1
+  * 1
+* Øvelse 2
+  * 1
+  * 2
+  * 3
 
+![Studieteknik Use_Case_Diagram](https://github.com/DanjalSkaalum/Wiki.tec/assets/91737685/c5d32b29-f2a7-4f18-8ab9-2a65b8de553c)
+![Studieteknik Mockup](https://github.com/DanjalSkaalum/Wiki.tec/assets/91737685/95efe733-23c6-41e1-a91f-2fda9cd93c02)
